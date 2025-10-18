@@ -1,0 +1,87 @@
+body {
+    background-color: hsl(0, 0%, 20%);
+    color: hsl(60, 100%, 50%);
+    text-align: center;
+    font-family: "Mulish";
+    width: 100%;
+    margin: auto;
+    max-width: 50vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /* display:none; */
+}
+
+
+
+input {
+    font-size: 1.3rem;
+    padding: 10px;
+    background-color: hsl(60, 100%, 80%);
+    width: 80%;
+    border-radius: 50px;
+
+}
+button {
+    font-size: 1.3rem;
+    padding: 10px;
+    background-color: hsl(60, 100%, 50%);
+    border: none;
+    cursor: pointer;
+    border-radius: 50px ;
+    /* width: 20%; */
+}
+#add {
+    border-radius: 50px;
+    font-size: 1.3rem;
+    padding: 10px;
+
+}
+
+#switch {
+    display: flex;
+    justify-content: space-between;
+    background-color: hsl(60, 100%, 70%);
+    margin-top: 20px;
+    margin-bottom: 15px;
+    /* margin: 20px; */
+    border-radius: 50px;
+}
+
+.tasksbtn {
+    background-color: hsla(25, 100%, 55%, 1.00);
+    color: rgb(0, 0, 0);
+    /* border: 2px solid black; */
+    width: 20%;
+    /* padding: 10px; */
+    font-size: 1.2rem;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+}
+
+.newtaskdiv {
+    display: flex;
+    justify-content: space-between;
+    background-color: hsl(60, 100%, 50%);
+    /* color: black; */
+    margin-top: 10px;
+    min-height: 50px;
+    border: 3px solid rgb(255, 255, 255);
+    border-radius: 20px;
+    /* padding: 5px; */
+}
+
+.newtask {
+    color: rgb(0, 0, 0);
+    margin: 15px;
+    font-family: monospace;
+    font-size: 1.2rem;
+}
+
+.tasksbtn:hover {
+    background-color: hsla(25, 100%, 65%, 1.00);
+}
+.tasksbtn:active {
+    background-color: hsla(25, 100%, 75%, 1.00);
+}

@@ -47,7 +47,7 @@ function completedTask(parentEl) {
     const parentbtn = parent.querySelector("button");
     activeDiv.removeChild(parent);
     completedDiv.appendChild(parent);
-    parentbtn.innerText = "Remove";
+    parentbtn.innerText = "🗑️";
     parent.style.backgroundColor = "hsla(25, 100%, 55%, 1.00)";
     parentbtn.style.backgroundColor = "hsl(60, 100%, 50%)";
     saveData();
@@ -71,7 +71,7 @@ function addTask() {
     const taskBtn = document.createElement("button");
     taskBtn.addEventListener('click', () => completedTask(taskBtn.parentElement));
     newTaskDiv.classList.add("newtaskdiv")
-    taskBtn.innerText = "Done";
+    taskBtn.innerText = "✅";
     taskBtn.classList.add("tasksbtn");
     newTask.textContent = inpData;
     newTask.classList.add("newtask");
@@ -84,6 +84,7 @@ function addTask() {
     activeDiv.appendChild(newTaskDiv);
 
     saveData();
+    showActive();
 
     
     inp.value = "";
